@@ -45,7 +45,6 @@ Aspiring Cloud Developer with a demonstrated history of designing and deploying 
 1. ❗️ Opened issue [#51556](https://github.com/hashicorp/terraform-provider-aws/issues/51556) in [hashicorp/terraform-provider-aws](https://github.com/hashicorp/terraform-provider-aws)<br>
 2. ❗️ Opened issue [#2343](https://github.com/crossplane-contrib/provider-upjet-aws/issues/2343) in [crossplane-contrib/provider-upjet-aws](https://github.com/crossplane-contrib/provider-upjet-aws)<br>
 3. ⬆️ Pushed undefined commit(s) to [Saff-Buraq-Dev/maison-home-assistant](https://github.com/Saff-Buraq-Dev/maison-home-assistant)<br>
-4. ⬆️ Pushed undefined commit(s) to [Saff-Buraq-Dev/maison-home-assistant](https://github.com/Saff-Buraq-Dev/maison-home-assistant)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <br/>
